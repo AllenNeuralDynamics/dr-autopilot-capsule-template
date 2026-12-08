@@ -1,0 +1,9 @@
+{
+	"version": 1,
+	"attached_datasets": [
+		{
+			"id": "6d6388a9-72ad-4ca6-ac07-4f266069e5ba",
+			"mount": "dynamicrouting_datacube_v0.0.305"
+		}
+	]
+}
