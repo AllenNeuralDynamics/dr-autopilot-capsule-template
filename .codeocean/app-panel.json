@@ -20,7 +20,7 @@
 			"id": "ftauJDYnX5vX6Xyu",
 			"name": "workflow",
 			"param_name": "workflow",
-			"description": "'prompt' runs a general one-shot prompt; the others are Feynman research workflows.",
+			"description": "'prompt' runs a general one-shot prompt; the others are Feynman research workflows (see README.md).",
 			"type": "list",
 			"value_type": "string",
 			"default_value": "prompt",
@@ -73,8 +73,8 @@
 			"id": "wOCEZ4Rom3Wq0X4R",
 			"name": "resume [optional]",
 			"param_name": "resume",
-			"description": "Computation ID of an earlier run of this capsule: restore its results/ and continue its Feynman session with this input. Requires CODE_OCEAN_API_TOKEN.",
-			"help_text": "Computation ID of an earlier run of this capsule: restore its results/ and continue its Feynman session with this input. Requires CODE_OCEAN_API_TOKEN.",
+			"description": "Computation ID of an earlier run of this capsule: restore its results/ and continue its session with this input. Requires Code Ocean API credentials.",
+			"help_text": "Computation ID of an earlier run of this capsule: restore its results/ and continue its Feynman session with this input. Requires Code Ocean API credentials.",
 			"type": "text",
 			"value_type": "string"
 		},
@@ -82,8 +82,8 @@
 			"id": "6v1FKpqP6PKpQF6w",
 			"name": "previous [optional]",
 			"param_name": "previous",
-			"description": "Computation IDs of earlier runs (comma-separated, optionally 'name = <id>'), merged into results/ as read-only sources; this run starts a new session. Also reads code/PREVIOUS.md. Requires CODE_OCEAN_API_TOKEN.",
-			"help_text": "Computation IDs of earlier runs (comma-separated, optionally 'name = <id>'), merged into results/ as read-only sources; this run starts a new session. Also reads code/PREVIOUS.md. Requires CODE_OCEAN_API_TOKEN.",
+			"description": "Computation IDs of earlier runs (comma-separated), merged into results/ as read-only sources; this run starts a new session.",
+			"help_text": "Computation IDs of earlier runs (comma-separated, optionally 'name = \u003cid\u003e'), merged into results/ as read-only sources; this run starts a new session. Also reads code/PREVIOUS.md. Requires Code Ocean API credentials.",
 			"type": "text",
 			"value_type": "string"
 		}
